@@ -1,0 +1,66 @@
+/* General Styling */
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+header {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Navigation */
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* Hover Effect */
+nav a:hover {
+    color: yellow;
+}
+
+/* Sections */
+section {
+    padding: 20px;
+    margin: 20px;
+    background: white;
+    border-radius: 10px;
+}
+
+/* Images */
+img {
+    width: 200px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+/* Table */
+table {
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+/* Form */
+input, textarea {
+    width: 100%;
+    padding: 8px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: #333;
+    color: white;
+    padding: 10px;
+}
